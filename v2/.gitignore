@@ -1,0 +1,6 @@
+.venv/
+model/
+chroma/
+out/
+__pycache__/
+.pytest_cache/

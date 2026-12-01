@@ -1,0 +1,6 @@
+chromadb==1.5.9
+onnxruntime==1.32.0
+numpy==2.5.5
+tokenizers==0.23.3
+python-telegram-bot==22.8
+httpx==0.28.1

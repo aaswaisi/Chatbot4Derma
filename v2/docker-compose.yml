@@ -1,0 +1,12 @@
+# Chatbot4Derma v2. From the repository root:
+#   docker compose -f v2/docker-compose.yml up -d
+# Only one bot may use a Telegram token at a time: stop the paper version first (docker compose down).
+name: chatbot4derma-v2
+services:
+  bot:
+    build:
+      context: ..
+      dockerfile: v2/Dockerfile
+    image: chatbot4derma:v2
+    env_file: ../.env
+    restart: unless-stopped
