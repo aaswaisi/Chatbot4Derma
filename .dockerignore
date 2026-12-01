@@ -1,0 +1,10 @@
+.git
+.env
+*.docx
+*.pdf
+*.ipynb
+For publication
+chatbot4derma_final_project_nlp.py
+chroma
+out
+**/__pycache__

@@ -1,0 +1,6 @@
+services:
+  bot:
+    build: .
+    image: chatbot4derma:latest
+    env_file: .env
+    restart: unless-stopped
