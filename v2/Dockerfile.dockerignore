@@ -1,0 +1,9 @@
+# Build context is the repository root; send only what the v2 image needs.
+*
+!Dataset_Chatbot4Derma_Scraped_Articles.csv
+!v2
+v2/*
+!v2/requirements.txt
+!v2/requirements-build.txt
+!v2/derma
+**/__pycache__
